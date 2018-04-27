@@ -1,18 +1,16 @@
 ```
-TODO: Should we add references to other pages in wiki (possibly pages intended for framework developers)? 
+This is a developer preview and beta version of Poseidon Next.
 ```
 
 # Poseidon Dev Host
 ## Installation
-In order to start developing Poseidon Applications, you should get **kognifai-poseidon-dev-host**. You can install from NPM globally:
+In order to start developing Poseidon Applications, you should get **@kognifai/poseidon-dev-host**. You can install from NPM globally:
 ```powershell
-npm install kognifai-poseidon-dev-host –g
+npm install @kognifai/poseidon-dev-host –g
 ```
 
-More details on: [Local Poseidon Host](https://kognifai.visualstudio.com/PoseidonNext/_wiki/wikis/PoseidonNext.wiki?wikiVersion=GBwikiMaster&pagePath=%2FPoseidon%20Next%2FGetting%20Started%2FLocal%20Poseidon%20Host)
-
 ## Hosting
-After you've globally installed  **kognifai-poseidon-dev-host** you can start it with the following command:
+After you've globally installed  **@kognifai/poseidon-dev-host** you can start it with the following command:
 ```powershell
 poseidon-dev-host --next
 ```
@@ -29,18 +27,18 @@ cd c:\poseidon-apps\test-modules
 ```
 You can use NPM to install the test modules:
 ```powershell
-npm install kognifai-poseidon-authenticationservicetestpage
-npm install kognifai-poseidon-authorizationservicetestpage
-npm install kognifai-poseidon-configurationservicetestpage
-npm install kognifai-poseidon-dashboardstestpage
-npm install kognifai-poseidon-datetimeformattingservicetestpage
-npm install kognifai-poseidon-loggingservicetestpage
-npm install kognifai-poseidon-messageservicetestpage
-npm install kognifai-poseidon-settingsservicetestpage
-npm install kognifai-poseidon-statisticsservicetestpage
-npm install kognifai-poseidon-timeseriestestpage
-npm install kognifai-poseidon-toolsmenutestpage
-npm install kognifai-poseidon-uomservicetestpage
+npm install @kognifai/poseidon-authenticationservicetestpage
+npm install @kognifai/poseidon-authorizationservicetestpage
+npm install @kognifai/poseidon-configurationservicetestpage
+npm install @kognifai/poseidon-dashboardstestpage
+npm install @kognifai/poseidon-datetimeformattingservicetestpage
+npm install @kognifai/poseidon-loggingservicetestpage
+npm install @kognifai/poseidon-messageservicetestpage
+npm install @kognifai/poseidon-settingsservicetestpage
+npm install @kognifai/poseidon-statisticsservicetestpage
+npm install @kognifai/poseidon-timeseriestestpage
+npm install @kognifai/poseidon-toolsmenutestpage
+npm install @kognifai/poseidon-uomservicetestpage
 ```
 
 You can now tell **poseidon-dev-host** to load these modules:
@@ -64,7 +62,7 @@ Open a browser at http://localhost:8080 in order to see the modules:
 ## Looking at the module sources 
 You can open the source code for each of the test modules in VS Code:
 ```powershell
-code C:\poseidon-apps\test-modules\node_modules\kognifai-poseidon-authenticationservicetestpage
+code C:\poseidon-apps\test-modules\node_modules\@kognifai/poseidon-authenticationservicetestpage
 ```
 The test modules provide examples on how to use the services provided by the framework.
 
@@ -82,8 +80,6 @@ npm install -g generator-kognifai-poseidon
 ```
 
 ## Using the generator
-(More details on: [Creating a package and module with Yeoman](https://kognifai.visualstudio.com/PoseidonNext/_wiki/wikis/PoseidonNext.wiki?wikiVersion=GBwikiMaster&pagePath=%2FPoseidon%20Next%2FDeveloper%20documentation%2FCreating%20a%20package%20and%20module%20with%20Yeoman))
-
 You should use the generator in an empty directory:
 ```powershell
 mkdir c:\poseidon-apps\modules\my-first-app
@@ -118,12 +114,8 @@ You can simply copy them to your new **C:\poseidon-apps\modules** directory, and
 
 ![image.png](.attachments/image-13c57682-818a-4152-9f29-564db446b268.png)
 
-## Using a framework service
-```
-TODO: add description on how to install a package and use a service provided by the framework
-```
 
 # Next Steps
-```
-TODO: add links to other wiki pages, e.g. pages describing services, etc.
-```
+
+Next step is to explore the services and tools that comes with Poseidon Next.
+

@@ -5,8 +5,8 @@
 ##Import
 
 ```typescript
-import { IResource, Permissions } from 'kognifai-poseidon-authorizationservice';
-import { AuthorizationService } from 'kognifai-poseidon-ng-authorizationservice';
+import { IResource, Permissions } from '@kognifai/poseidon-authorizationservice';
+import { AuthorizationService } from '@kognifai/poseidon-ng-authorizationservice';
 ```
 
 ##Injection
@@ -35,8 +35,8 @@ export enum Permissions {
 ## Example usage of the authorization service is shown below:
 
 ```typescript
-import { IResource, Permissions } from 'kognifai-poseidon-authorizationservice';
-import { AuthorizationService } from 'kognifai-poseidon-ng-authorizationservice';
+import { IResource, Permissions } from '@kognifai/poseidon-authorizationservice';
+import { AuthorizationService } from '@kognifai/poseidon-ng-authorizationservice';
 
 export class AppComponent implements OnInit {
   constructor(private authorizationService: AuthorizationService) {}

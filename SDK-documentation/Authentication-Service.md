@@ -64,7 +64,7 @@ Example (webpack):
 ```javascript
 new CopyWebpackPlugin([
 {
-   "from": "./node_modules/kognifai-poseidon-authenticationservice/dist/frame.html",
+   "from": "./node_modules/@kognifai/poseidon-authenticationservice/dist/frame.html",
    "to": ""
 }]);
 ```

@@ -4,7 +4,7 @@ A widget is an Angular component that can be dynamically added to a view, rearra
 # Prerequisites
 The **Kognifai Dashboards**  package is required in order to create widgets. It can be installed into the destination project like so:
 ```
-npm install kognifai-poseidon-dashboards --save
+npm install @kognifai/poseidon-dashboards --save
 ```
 
 # Views
@@ -110,7 +110,7 @@ In order for the paired components to be a valid Dashboards widget, they must in
 The main widget component should inherit from the ```WidgetComponent``` interface, like so:
 
 ```typescript
-import { WidgetComponent } from 'kognifai-poseidon-dashboards';
+import { WidgetComponent } from '@kognifai/poseidon-dashboards';
 
 ...
 
@@ -132,7 +132,7 @@ Currently **NOT** implemented in framework.
 Here is an example of a full widget component definition:
 ```typescript
 import { Component, Input, OnChanges, SimpleChanges } from '@angular/core';
-import { WidgetComponent, WidgetConfiguration } from 'kognifai-poseidon-dashboards';
+import { WidgetComponent, WidgetConfiguration } from '@kognifai/poseidon-dashboards';
 
 @Component({
     templateUrl: './demowidget.component.html',
@@ -194,7 +194,7 @@ Here is a full example of a widget's **edit component**:
 
 ```typescript
 import { Component } from '@angular/core';
-import { WidgetEditComponent, WidgetConfiguration } from 'kognifai-poseidon-dashboards';
+import { WidgetEditComponent, WidgetConfiguration } from '@kognifai/poseidon-dashboards';
 
 @Component({
     templateUrl: './demowidget.edit.component.html',

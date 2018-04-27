@@ -6,7 +6,7 @@ A widgets package is an Angular module that currently has two main purposes:
 # Prerequisites
 The **Kognifai Dashboards**  package is required in order to create widgets packages. It can be installed into the destination project like so:
 ```
-npm install kognifai-poseidon-dashboards --save
+npm install @kognifai/poseidon-dashboards --save
 ```
 
 # Contracts
@@ -90,7 +90,7 @@ import { NgModule } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
 
-import { DashboardsModule, DashboardsWidgetService } from 'kognifai-poseidon-dashboards';
+import { DashboardsModule, DashboardsWidgetService } from '@kognifai/poseidon-dashboards';
 
 import { DemoWidgetComponent } from './demowidget/demowidget.component';
 import { DemoWidgetEditComponent } from './demowidget/edit/demowidget.edit.component';

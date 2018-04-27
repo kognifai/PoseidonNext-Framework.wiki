@@ -1,6 +1,6 @@
 # Description
 
-The Date time formatter service is used to specify the date and time format which is to be displayed to the end user   for application specific use cases. The package is independently developed without having any dependency on angular5 or with any of its sister libraries. The primary dependency for this package is moment.js .
+The Date time formatter service is used to specify the date and time format which is to be displayed to the end user for application specific use cases. The package is independently developed without having any dependency on angular5 or with any of its sister libraries. The primary dependency for this package is moment.js .
 
 #Using the date time formatter service
 

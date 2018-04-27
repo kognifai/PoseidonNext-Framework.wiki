@@ -5,8 +5,8 @@
 ## Import
 
 ```typescript
-import { StatisticsService } from 'kognifai-poseidon-ng-statisticsservice';
-import { IStatisticRecord, StatisticOperationTypes } from 'kognifai-poseidon-statisticsservice';
+import { StatisticsService } from '@kognifai/poseidon-ng-statisticsservice';
+import { IStatisticRecord, StatisticOperationTypes } from '@kognifai/poseidon-statisticsservice';
 ```
 ## Injection
 ```typescript

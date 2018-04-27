@@ -11,7 +11,7 @@ First import the following two lines of code into the component where Unit Of Me
 
 ```javascript
 import { UOMService } from '../your relative path';
-import { UnitConversionService, IUnitConversionService, IUnitSet, IUnit } from 'kognifai-poseidon- unitofmeasurementservice';
+import { UnitConversionService, IUnitConversionService, IUnitSet, IUnit } from '@kognifai/poseidon-unitofmeasurementservice';
 ```
 
 And  then inject it into the constructor in the following manner.

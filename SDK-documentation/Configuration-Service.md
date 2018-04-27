@@ -8,7 +8,7 @@ Configuration service is used to fetch some basic configurational information fo
 To use the configuration service it has to be imported as follows
 
 ```typescript
-import { ConfigurationService } from 'kognifai-poseidon-configuration';
+import { ConfigurationService } from '@kognifai/poseidon-configuration';
 ```
 
 Injection is as below:
@@ -43,14 +43,14 @@ export interface IConfiguration {
 ```
 The above **IConfiguration** interface in itself is a package and has to be imported:
 ```typescript
-import { IConfiguration } from 'kognifai-poseidon-configurationinterface';
+import { IConfiguration } from '@kognifai/poseidon-configurationinterface';
 ```
 
 ### Example Usage of Configuration Service:
 
 ```typescript
-import { ConfigurationService } from 'kognifai-poseidon-configuration';
-import { IConfiguration } from 'kognifai-poseidon-configurationinterface';
+import { ConfigurationService } from '@kognifai/poseidon-configuration';
+import { IConfiguration } from '@kognifai/poseidon-configurationinterface';
 
 @Injectable()
 export class ExampleComponent  {
@@ -151,7 +151,7 @@ To demonstrate customization, we add **"apiEndpoint"** as one of the new propert
 ```
 We extend the **IConfiguration** Interface.
 ```typescript
-import { IConfiguration } from 'kognifai-poseidon-configurationinterface';
+import { IConfiguration } from '@kognifai/poseidon-configurationinterface';
 
 export interface IExtendedConfiguration extends IConfiguration {
   apiEndpoint: string;
@@ -160,7 +160,7 @@ export interface IExtendedConfiguration extends IConfiguration {
 The above extended interface can now be used with **ConfigurationService**.   The code snippet below demonstrates it.
 
 ```typescript
-import { ConfigurationService } from 'kognifai-poseidon-configuration';
+import { ConfigurationService } from '@kognifai/poseidon-configuration';
 
 @Injectable()
 export class ModifiedExampleComponent  {
