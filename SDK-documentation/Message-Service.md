@@ -89,7 +89,7 @@ Four modal functions are provided in the package.
     ]);
 ```
 
-##Toaster Functions
+## Toaster functions
 
 The basic syntax of the notification/toaster  functions are as follows.
 
@@ -105,7 +105,7 @@ Four toaster functions are provided in the package.
 3. **toastWarning**
 4. **toastSuccess**
 
-## Toaster Usecases
+## Toaster usecases
 **Toaster with only message :**
 
 ```this.messageservice.toastSuccess('I am a success notification');```

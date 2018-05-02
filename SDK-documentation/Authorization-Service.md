@@ -2,14 +2,14 @@
 
 **Authorization Service** is one of the services in **Application Framework**, which helps in managing resources and its associated permissions.  
 
-##Import
+## Import
 
 ```typescript
 import { IResource, Permissions } from '@kognifai/poseidon-authorizationservice';
 import { AuthorizationService } from '@kognifai/poseidon-ng-authorizationservice';
 ```
 
-##Injection
+## Injection
 
 ```typescript
 constructor(private authorizationService: AuthorizationService) {}
