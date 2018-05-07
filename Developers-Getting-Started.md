@@ -76,7 +76,7 @@ npm install -g yo
 ## Installing the Yeoman generator
 You can install the **kognifai-poseidon** Yeoman generator from NPM:
 ```powershell
-npm install -g generator-kognifai-poseidon
+npm install -g @kognifai/generator-kognifai-poseidon
 ```
 
 ## Using the generator
