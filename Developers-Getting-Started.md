@@ -32,7 +32,6 @@ You can use NPM to install the test modules:
 npm install @kognifai/poseidon-authenticationservicetestpage
 npm install @kognifai/poseidon-authorizationservicetestpage
 npm install @kognifai/poseidon-configurationservicetestpage
-npm install @kognifai/poseidon-dashboardstestpage
 npm install @kognifai/poseidon-datetimeformattingservicetestpage
 npm install @kognifai/poseidon-loggingservicetestpage
 npm install @kognifai/poseidon-messageservicetestpage
