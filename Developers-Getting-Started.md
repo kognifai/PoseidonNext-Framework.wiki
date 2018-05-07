@@ -1,12 +1,14 @@
 ```
 This is a developer preview and beta version of Poseidon Next.
 ```
+# Prerequisites
+[NodeJs 8+](https://nodejs.org/)
 
 # Poseidon Dev Host
 ## Installation
 In order to start developing Poseidon Applications, you should get **@kognifai/poseidon-dev-host**. You can install from NPM globally:
 ```powershell
-npm install -g @kognifai/poseidon-dev-host 
+npm install -g @kognifai/poseidon-dev-host
 ```
 
 ## Hosting
