@@ -30,7 +30,7 @@ interface ICommonDataService {
 
 # Using the CommonDataService
 
-###Example 
+### Example 
 Lets say we want to visualize realtime data from stock market and use it via application framework.
 We first create stock data provider. In our case. One data provider to get available stocks.
 
