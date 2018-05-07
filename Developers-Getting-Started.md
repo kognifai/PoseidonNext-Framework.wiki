@@ -85,7 +85,7 @@ You should use the generator in an empty directory:
 ```powershell
 mkdir c:\poseidon-apps\modules\my-first-app
 cd c:\poseidon-apps\modules\my-first-app
-yo kognifai-poseidon:module
+yo @kognifai/poseidon:module
 ```
 Follow the instructions of the generator to fill in the required information. After the generator completes, you will have a working simple application. 
 - You can use VS Code to edit the source code
