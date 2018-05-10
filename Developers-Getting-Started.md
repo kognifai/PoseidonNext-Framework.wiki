@@ -4,7 +4,7 @@ This is a developer preview and beta version of Poseidon Next.
 # Prerequisites
 [NodeJs 8+](https://nodejs.org/)
 
-To check installed node version:
+To check installed node.js version:
 ```powershell
 node --version
 ```
