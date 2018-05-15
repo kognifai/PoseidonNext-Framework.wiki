@@ -91,6 +91,13 @@ mkdir c:\poseidon-apps\modules\my-first-app
 cd c:\poseidon-apps\modules\my-first-app
 yo @kognifai/poseidon:module
 ```
+**NOTE:**
+It is recommended that the application name specified when using the Yeoman generator is the same as the root folder name on disk. If not, open your [my-app-name].manifest.json file after the application Yeoman generator has run and update the path variable to match your application root folder on disk:
+
+```"path": "/Server/Modules/[root_folder_on_disk]/dist/bundles/testapp.umd#AppModule"```
+
+This is a temporary workaround.
+
 Follow the instructions of the generator to fill in the required information. After the generator completes, you will have a working simple application. 
 - You can use VS Code to edit the source code
 ```powershell
