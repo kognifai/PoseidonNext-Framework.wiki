@@ -1,12 +1,18 @@
 ```
 This is a developer preview and beta version of Poseidon Next.
 ```
+# Prerequisites
+[NodeJs 8 or greater](https://nodejs.org/)
 
+To check installed node.js version:
+```powershell
+node --version
+```
 # Poseidon Dev Host
 ## Installation
 In order to start developing Poseidon Applications, you should get **@kognifai/poseidon-dev-host**. You can install from NPM globally:
 ```powershell
-npm install @kognifai/poseidon-dev-host –g
+npm install -g @kognifai/poseidon-dev-host
 ```
 
 ## Hosting
@@ -30,7 +36,6 @@ You can use NPM to install the test modules:
 npm install @kognifai/poseidon-authenticationservicetestpage
 npm install @kognifai/poseidon-authorizationservicetestpage
 npm install @kognifai/poseidon-configurationservicetestpage
-npm install @kognifai/poseidon-dashboardstestpage
 npm install @kognifai/poseidon-datetimeformattingservicetestpage
 npm install @kognifai/poseidon-loggingservicetestpage
 npm install @kognifai/poseidon-messageservicetestpage
@@ -45,7 +50,7 @@ You can now tell **poseidon-dev-host** to load these modules:
 (Remember stop the **poseidon-dev-host** if it is currently running. You can do that by pressing Ctrl+C in the console)
 
 ```powershell
-poseidon-dev-host --next C:\poseidon-apps\test-modules\node_modules
+poseidon-dev-host --next C:\poseidon-apps\test-modules\node_modules\@kognifai
 ```
 The last parameter specifies the directory in which **poseidon-dev-host** will look for modules. A module is considered a directory which contains a module manifest, so the rest of the subdirectories under node_modules (if any) will be ignored.
 When the command is executed, the host should output a message listing all the modules' manifests it found, similar to:
@@ -76,7 +81,7 @@ npm install -g yo
 ## Installing the Yeoman generator
 You can install the **kognifai-poseidon** Yeoman generator from NPM:
 ```powershell
-npm install -g generator-kognifai-poseidon
+npm install -g @kognifai/generator-poseidon
 ```
 
 ## Using the generator
@@ -84,9 +89,8 @@ You should use the generator in an empty directory:
 ```powershell
 mkdir c:\poseidon-apps\modules\my-first-app
 cd c:\poseidon-apps\modules\my-first-app
-yo kognifai-poseidon:module
+yo @kognifai/poseidon:module
 ```
-
 **NOTE:**
 It is recommended that the application name specified when using the Yeoman generator is the same as the root folder name on disk. If not, open your [my-app-name].manifest.json file after the application Yeoman generator has run and update the path variable to match your application root folder on disk:
 
