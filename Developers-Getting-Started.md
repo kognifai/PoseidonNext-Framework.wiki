@@ -86,6 +86,14 @@ mkdir c:\poseidon-apps\modules\my-first-app
 cd c:\poseidon-apps\modules\my-first-app
 yo kognifai-poseidon:module
 ```
+
+**NOTE:**
+It is recommended that the application name specified when using the Yeoman generator is the same as the root folder name on disk. If not, open your [my-app-name].manifest.json file after the application Yeoman generator has run and update the path variable to match your application root folder on disk:
+
+```"path": "/Server/Modules/[root_folder_on_disk]/dist/bundles/testapp.umd#AppModule"```
+
+This is a temporary workaround.
+
 Follow the instructions of the generator to fill in the required information. After the generator completes, you will have a working simple application. 
 - You can use VS Code to edit the source code
 ```powershell
@@ -115,7 +123,27 @@ You can simply copy them to your new **C:\poseidon-apps\modules** directory, and
 ![image.png](.attachments/image-13c57682-818a-4152-9f29-564db446b268.png)
 
 
+# Using the Kognifai Design System
+
+Kognifai Design System is a collection of design patterns, components and guidelines for creating unified and coherent UI in the Kognifai ecosystem.
+
+It contains a set of easy-to-use HTML/CSS components. It does not include JavaScript since we aim to be versatile and technology agnostic. Use it together with any JS framework.
+
+To read the documentation head over to [https://designsystem.kognif.ai/](https://designsystem.kognif.ai/)
+
 # Next Steps
 
 Next step is to explore the services and tools that comes with Poseidon Next.
+
+# Attributions
+Please see the attribution file [KognifaiPoseidonNext-Attribution](https://github.com/kognifai/PoseidonNext_Samples/blob/master/KognifaiPoseidonNext-Attribution.pdf)
+
+# License
+Read the copyright information and terms and conditions for usage and development of the software [here](https://github.com/kognifai/Core_Documentation/blob/master/LinkedPages/License.md).
+
+
+
+
+
+
 
