@@ -130,6 +130,3 @@ export class DashboardsModule {
     }
 }
 ```
-
-# Structure
-A widgets package for Dashboards should be implemented as a [Kognifai module](/Poseidon-Next/Developer-documentation/Creating-a-package-and-module-with-Yeoman).
