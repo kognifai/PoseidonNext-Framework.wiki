@@ -215,4 +215,4 @@ export class DemoWidgetEditComponent implements WidgetEditComponent {
 ```
 
 ## Registration
-For information on how to register a widget, so it can be available to Dashboards, please see the [Create a widgets package](/Poseidon-Next/Creating-a-widgets-package) article.
+For information on how to register a widget, so it can be available to Dashboards, please see the [Create a widgets package](https://github.com/kognifai/PoseidonNext-Framework/wiki/Creating-a-widgets-package) article.
